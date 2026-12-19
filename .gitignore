@@ -1,0 +1,13 @@
+.venv/
+audio/
+models/
+sessions/
+minutes_test/
+results/
+videos.tsv
+app/build/
+app/install/test/*.wav
+__pycache__/
+*.pyc
+.DS_Store
+*.log
